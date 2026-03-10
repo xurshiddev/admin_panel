@@ -1,0 +1,14 @@
+import re
+
+
+INIT_DATA_TTL_SECONDS = 24 * 60 * 60
+ACCESS_TOKEN_TTL_SECONDS = 8 * 60 * 60
+
+# Alert thresholds for Admin Dashboard v2
+PENDING_RATIO_HIGH_THRESHOLD = 0.35
+VOTE_DROP_DAY_OVER_DAY_THRESHOLD = 0.7
+INACTIVE_APPS_HIGH_THRESHOLD = 0.4
+PAYOUT_SPIKE_THRESHOLD = 1.8
+
+UUID_PATTERN = re.compile(r"([a-zA-Z0-9]{8}-[a-zA-Z0-9]{4}-[a-zA-Z0-9]{4}-[a-zA-Z0-9]{4}-[a-zA-Z0-9]{12})")
+LOWER_SNAKE_PATTERN = re.compile(r"^[a-z0-9_]+$")
